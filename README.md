@@ -7,7 +7,8 @@ Dataset: State Drug Utilization Data (SDUD)
 Years: 2022 and 2024
 
 Download link:
-https://www.medicaid.gov/medicaid/prescription-drugs/state-drug-utilization-data/index.html
+https://download.medicaid.gov/data/sdud2022_updatedJuly2026.csv
+https://download.medicaid.gov/data/sdud2024_updatedJuly2026.csv
 
 The original datasets are not included in this repository due to their large file sizes.
 
